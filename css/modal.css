@@ -196,6 +196,7 @@
   color: inherit;
 }
 .modal-button-submit {
+  font-weight: 500;
   display: block;
   font-size: 16px;
   margin: 0 auto;
